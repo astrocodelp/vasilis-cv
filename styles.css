@@ -188,6 +188,45 @@ footer p { margin: 0; }
   }
 }
 
+/* Buttons */
+.btn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  height: 2rem;
+  padding: 0 0.875rem;
+  font: 500 14px/1 var(--sans);
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 140ms var(--ease-out), background-color 150ms ease, color 150ms ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn-primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--paper); color: var(--ink); }
+  .btn-primary:hover { background: var(--muted); color: var(--paper); border-color: var(--muted); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition-property: background-color, color; transition-duration: 150ms; }
+  .btn:active { transform: none; }
+}
+
+/* Hire and FAQ (portfolio) */
+.hire p { margin: 0 0 0.75rem; }
+.hire .lines { margin-bottom: 1.25rem; }
+.cta { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+@media (hover: hover) and (pointer: fine) {
+  .hire .btn:not(.btn-primary):hover { background: var(--surface); }
+}
+.faq div { padding: 0.5rem 0; }
+.faq dt { font-weight: 500; }
+.faq dd { margin: 0; color: var(--muted); }
+
 /* 404 */
 .nf p { margin: 0 0 1rem; }
 .topnav { margin: 0 0 2rem; font-size: 0.875rem; }

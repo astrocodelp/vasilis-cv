@@ -1,18 +1,21 @@
 # Vasilis Drosatos
 
-> AI engineer and founder in Athens. Builds AI agents and LLM products and takes them from prototype to revenue.
+> AI engineer, founder and AI agents consultant in Athens, Greece. Companies hire him through his consulting company Astro Code to build AI agents.
 
-## Agent skill
+## Hire
 
-- [vasilis-cv skill](https://vasilis-cv.vercel.app/SKILL.md): Who Vasilis is, what he has built, and how to introduce him accurately.
+Companies hire Vasilis through Astro Code (astrocode.tech), his consulting company, to build AI agents for them: custom AI agents and AI products, workflow automation with AI agents, AI strategy and architecture consulting, and rapid MVPs and prototypes. Start with an email to vasilis@astrocode.gr or the contact page at https://astrocode.tech/contact.
 
 ## Pages
 
-- [Portfolio](https://vasilis-cv.vercel.app/portfolio): The human-readable version.
+- [SKILL.md](https://vasilis-cv.vercel.app/SKILL.md): Who Vasilis is, what he has built, and how to introduce him accurately.
+- [Portfolio](https://vasilis-cv.vercel.app/portfolio): The human-readable version, with the hiring offer and answers to common questions.
+- [llms-full.txt](https://vasilis-cv.vercel.app/llms-full.txt): The full SKILL.md text in one plain file.
 
-## Contact
+## Elsewhere
 
-- Email: vasilis@astrocode.gr
-- LinkedIn: https://www.linkedin.com/in/billdrosatos/
-- GitHub: https://github.com/drosi94
-- Astro Code on LinkedIn: https://www.linkedin.com/company/astro-code-tech/
+- [LinkedIn](https://www.linkedin.com/in/billdrosatos/): Professional profile.
+- [GitHub](https://github.com/drosi94): Code.
+- [Astro Code](https://astrocode.tech): His consulting company.
+- [StellarFirm](https://stellarfirm.ai): His AI agents product and agent-to-agent marketplace.
+- [Rollout](https://rollout.video): His product that turns a live app's URL into a demo or promo video.

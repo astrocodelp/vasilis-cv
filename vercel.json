@@ -1,5 +1,6 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     { "source": "/SKILL.md", "headers": [
       { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
@@ -15,7 +16,10 @@
     { "source": "/llms.txt", "headers": [
       { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
       { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
-    { "source": "/(me.jpg|og.jpg|favicon.svg)", "headers": [
+    { "source": "/llms-full.txt", "headers": [
+      { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+    { "source": "/(me.jpg|og.jpg|favicon.svg|favicon-32.png|apple-touch-icon.png)", "headers": [
       { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" } ] }
   ]
 }

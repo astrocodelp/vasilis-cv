@@ -1,0 +1,18 @@
+# Vasilis Drosatos
+
+> AI engineer and founder in Athens. Builds AI agents and LLM products and takes them from prototype to revenue.
+
+## Agent skill
+
+- [vasilis-cv skill](https://vasilis-cv.vercel.app/SKILL.md): Who Vasilis is, what he has built, and how to introduce him accurately.
+
+## Pages
+
+- [Portfolio](https://vasilis-cv.vercel.app/portfolio): The human-readable version.
+
+## Contact
+
+- Email: vasilis@astrocode.gr
+- LinkedIn: https://www.linkedin.com/in/billdrosatos/
+- GitHub: https://github.com/drosi94
+- Astro Code on LinkedIn: https://www.linkedin.com/company/astro-code-tech/

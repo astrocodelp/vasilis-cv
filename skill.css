@@ -1,0 +1,163 @@
+/* Fullscreen SKILL.md viewer (index.html) */
+body.skill-page { background: var(--surface); }
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem clamp(1rem, 3vw, 1.5rem);
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+}
+.js .bar { animation: enter-fade 300ms var(--ease-out) both; }
+.file { display: flex; align-items: center; gap: 0.625rem; min-width: 0; }
+.file img { width: 28px; height: 28px; border-radius: 50%; flex: none; object-fit: cover; }
+.path {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.actions { display: flex; align-items: center; gap: 0.5rem; flex: none; }
+.addwrap { position: relative; }
+
+.btn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  height: 2rem;
+  padding: 0 0.875rem;
+  font: 500 14px/1 var(--sans);
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 140ms var(--ease-out), background-color 150ms ease, color 150ms ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn-primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--paper); color: var(--ink); }
+  .btn-primary:hover { background: var(--muted); color: var(--paper); border-color: var(--muted); }
+}
+.short { display: none; }
+@media (max-width: 639px) {
+  .path { display: none; }
+  .full { display: none; }
+  .short { display: inline; }
+  .btn { padding: 0 0.625rem; }
+}
+
+/* Copy button with crossfading label */
+.copy { width: 5.5rem; padding: 0; }
+.copy span { grid-area: 1 / 1; transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out); }
+.copy .done { opacity: 0; transform: scale(0.96); }
+.copy.copied .label { opacity: 0; transform: scale(0.96); }
+.copy.copied .done { opacity: 1; transform: scale(1); }
+
+/* Buttons that need JS */
+.needs-js { display: none; }
+.js .needs-js { display: inline-grid; }
+.js .addwrap.needs-js { display: block; }
+
+/* Popover */
+.pop {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  width: min(26rem, calc(100vw - 2rem));
+  padding: 0.25rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  transform-origin: top right;
+  transition: opacity 140ms var(--ease-out), transform 140ms var(--ease-out), visibility 0s linear 140ms;
+}
+.pop[data-state="closed"] { opacity: 0; transform: scale(0.97); visibility: hidden; pointer-events: none; }
+.pop[data-state="open"] {
+  opacity: 1;
+  transform: scale(1);
+  visibility: visible;
+  transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out), visibility 0s;
+}
+@media (max-width: 639px) {
+  .addwrap { position: static; }
+  .pop { right: 0.75rem; }
+}
+.row { padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
+.row:last-child { border-bottom: 0; }
+.row h2 { position: static; margin: 0 0 0.5rem; font-size: 0.875rem; }
+.row p { margin: 0.5rem 0 0; font-size: 0.875rem; color: var(--muted); }
+.cmd { display: flex; gap: 0.5rem; align-items: flex-start; }
+.cmd pre {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0.5rem 0.625rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* The file */
+.file-body {
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 6vw, 5rem) clamp(3rem, 8vw, 6rem);
+}
+.file-body pre {
+  margin: 0;
+  padding-left: 3rem;
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.file-body code { display: block; max-width: 80ch; font: inherit; }
+@media (max-width: 639px) {
+  .file-body pre { font-size: 13.5px; padding-left: 2.25rem; }
+}
+.ln { display: block; position: relative; counter-increment: ln; }
+.file-body code { counter-reset: ln; }
+.ln::before {
+  content: counter(ln);
+  position: absolute;
+  left: -3rem;
+  width: 2.25rem;
+  text-align: right;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+@media (max-width: 639px) { .ln::before { left: -2.25rem; width: 1.5rem; } }
+.t-m { color: var(--muted); }
+.t-k { color: var(--canyon); }
+.t-v { color: var(--cobalt); }
+.t-h { color: var(--canyon); font-weight: 500; }
+.t-b { font-weight: 500; }
+
+.js .ln { animation: enter-line 400ms var(--ease-out) both; animation-delay: var(--d, 0ms); }
+@keyframes enter-line {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .ln { animation: none; }
+  .js .file-body code { animation: enter-fade 200ms ease both; }
+  .js .bar { animation-duration: 200ms; animation-timing-function: ease; }
+  .btn, .copy span, .pop { transition-property: opacity, background-color, color; transition-duration: 150ms; }
+  .btn:active { transform: none; }
+  .copy .done, .copy.copied .label, .pop[data-state="closed"] { transform: none; }
+}

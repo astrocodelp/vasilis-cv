@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vasilis-cv.vercel.app/sitemap.xml

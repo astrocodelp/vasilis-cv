@@ -1,0 +1,21 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    { "source": "/SKILL.md", "headers": [
+      { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+    { "source": "/skills/vasilis-cv/SKILL.md", "headers": [
+      { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+    { "source": "/.well-known/agent-skills/vasilis-cv/SKILL.md", "headers": [
+      { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+    { "source": "/.well-known/agent-skills/index.json", "headers": [
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+    { "source": "/llms.txt", "headers": [
+      { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+      { "key": "Access-Control-Allow-Origin", "value": "*" } ] },
+    { "source": "/(me.jpg|og.jpg|favicon.svg)", "headers": [
+      { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" } ] }
+  ]
+}

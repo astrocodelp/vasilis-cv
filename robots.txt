@@ -37,4 +37,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://vasilis-cv.vercel.app/sitemap.xml
+Sitemap: https://vasilis.si/sitemap.xml

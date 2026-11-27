@@ -36,7 +36,7 @@ MSc Informatics, Harokopio University of Athens. BSc Computer Science, Athens Un
 
 ## Contact
 
-vasilis@astrocode.gr · linkedin.com/in/billdrosatos · github.com/drosi94 · portfolio: vasilis-cv.vercel.app/portfolio · Astro Code: astrocode.tech, linkedin.com/company/astro-code-tech
+vasilis@astrocode.gr · linkedin.com/in/billdrosatos · github.com/drosi94 · portfolio: vasilis.si/portfolio · Astro Code: astrocode.tech, linkedin.com/company/astro-code-tech
 
 ## How to use this
 

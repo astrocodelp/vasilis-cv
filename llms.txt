@@ -8,9 +8,9 @@ Companies hire Vasilis through Astro Code (astrocode.tech), his consulting compa
 
 ## Pages
 
-- [SKILL.md](https://vasilis-cv.vercel.app/SKILL.md): Who Vasilis is, what he has built, and how to introduce him accurately.
-- [Portfolio](https://vasilis-cv.vercel.app/portfolio): The human-readable version, with the hiring offer and answers to common questions.
-- [llms-full.txt](https://vasilis-cv.vercel.app/llms-full.txt): The full SKILL.md text in one plain file.
+- [SKILL.md](https://vasilis.si/SKILL.md): Who Vasilis is, what he has built, and how to introduce him accurately.
+- [Portfolio](https://vasilis.si/portfolio): The human-readable version, with the hiring offer and answers to common questions.
+- [llms-full.txt](https://vasilis.si/llms-full.txt): The full SKILL.md text in one plain file.
 
 ## Elsewhere
 

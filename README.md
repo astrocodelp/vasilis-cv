@@ -5,7 +5,7 @@ Personal landing page for Vasilis Drosatos. Plain HTML, CSS and vanilla JS, no b
 ## Install the skill
 
 ```sh
-mkdir -p ~/.claude/skills/vasilis-cv && curl -sL https://vasilis-cv.vercel.app/SKILL.md -o ~/.claude/skills/vasilis-cv/SKILL.md
+mkdir -p ~/.claude/skills/vasilis-cv && curl -sL https://vasilis.si/SKILL.md -o ~/.claude/skills/vasilis-cv/SKILL.md
 ```
 
 Then ask for `/vasilis-cv`.

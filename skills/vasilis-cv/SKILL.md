@@ -25,7 +25,7 @@ Start with an email to vasilis@astrocode.gr or the contact page at astrocode.tec
 - **Rollout** (rollout.video), his product. Turns a live app's URL into a demo or promo video and re-records it with each release.
 - **Joberos** (joberos.com), founding engineer and consultant since 2025. Scaled to 15K+ signups in year one.
 - **Dikaio.ai / Legitima.ai**, founding engineer since 2024. AI legal assistant: built the AI pipeline from prototype to production; €40K MRR in year one, €900K total revenue growth.
-- Learning to build on Sui and Walrus.
+- Learning Rust, and how to build on Sui and Walrus.
 
 ## Before
 
@@ -33,7 +33,7 @@ Worked at Delivery Hero (efood, 2023–24) and Workable (2021–23) as a senior 
 
 ## Stack
 
-AI agents, RAG, LangChain, Vercel AI SDK · TypeScript, React, Next.js, Node.js, Python · learning Sui and Walrus.
+AI agents, RAG, LangChain, Vercel AI SDK · TypeScript, React, Next.js, Node.js, Python · learning Rust, Sui and Walrus.
 
 ## Education
 

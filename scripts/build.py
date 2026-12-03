@@ -44,7 +44,7 @@ shared=[
   'image':SITE+'/me.jpg','url':SITE+'/portfolio','email':'mailto:'+EMAIL,
   'address':{'@type':'PostalAddress','addressLocality':'Athens','addressCountry':'GR'},
   'nationality':{'@type':'Country','name':'Greece'},'knowsLanguage':['el','en'],
-  'knowsAbout':['AI agents','Agentic workflows','Large language models','Retrieval-augmented generation','LangChain','Vercel AI SDK','TypeScript','React','Next.js','Node.js','Python','Sui','Walrus'],
+  'knowsAbout':['AI agents','Agentic workflows','Large language models','Retrieval-augmented generation','LangChain','Vercel AI SDK','TypeScript','React','Next.js','Node.js','Python','Rust','Sui','Walrus'],
   'alumniOf':[{'@type':'CollegeOrUniversity','name':'Harokopio University of Athens'},{'@type':'CollegeOrUniversity','name':'Athens University of Economics and Business'}],
   'worksFor':ref(A),'sameAs':[LI,GH]},
  {'@type':'ProfessionalService','@id':A,'name':'Astro Code','url':'https://astrocode.tech',

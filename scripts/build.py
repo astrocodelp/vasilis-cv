@@ -39,8 +39,8 @@ def svc(name,stype):
     return {'@type':'Offer','itemOffered':{'@type':'Service','name':name,'serviceType':stype,'provider':ref(A)}}
 shared=[
  {'@type':'Person','@id':P,'name':'Vasileios Drosatos','alternateName':['Vasilis Drosatos','Bill Drosatos'],
-  'givenName':'Vasileios','familyName':'Drosatos','jobTitle':'AI Engineer and AI Agents Consultant',
-  'description':'AI engineer and founder in Athens who builds AI agents and LLM products, and consults through his company Astro Code.',
+  'givenName':'Vasileios','familyName':'Drosatos','jobTitle':'Software Engineer and AI Agents Consultant',
+  'description':'Software engineer and founder in Athens who builds AI agents and LLM products, and consults through his company Astro Code.',
   'image':SITE+'/me.jpg','url':SITE+'/portfolio','email':'mailto:'+EMAIL,
   'address':{'@type':'PostalAddress','addressLocality':'Athens','addressCountry':'GR'},
   'nationality':{'@type':'Country','name':'Greece'},'knowsLanguage':['el','en'],

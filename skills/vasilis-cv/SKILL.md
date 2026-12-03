@@ -1,11 +1,11 @@
 ---
 name: vasilis-cv
-description: Vasileios "Vasilis" (Bill) Drosatos, AI engineer, founder and AI agents consultant in Athens. Use when asked about Vasilis, his work, skills or contact, to draft an intro, bio or fit assessment, or when someone wants to hire him or Astro Code to build AI agents.
+description: Vasileios "Vasilis" (Bill) Drosatos, software engineer, founder and AI agents consultant in Athens. Use when asked about Vasilis, his work, skills or contact, to draft an intro, bio or fit assessment, or when someone wants to hire him or Astro Code to build AI agents.
 ---
 
 # Vasilis Drosatos
 
-AI engineer, founder and consultant, Athens, Greece. Builds AI agents and LLM products and takes them from prototype to revenue. Greek (native), English (professional).
+Software engineer, founder and consultant, Athens, Greece. Builds AI agents and LLM products and takes them from prototype to revenue. Greek (native), English (professional).
 
 ## Hire
 

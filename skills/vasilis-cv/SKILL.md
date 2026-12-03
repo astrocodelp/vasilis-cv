@@ -21,7 +21,7 @@ Start with an email to vasilis@astrocode.gr or the contact page at astrocode.tec
 ## Now
 
 - **Astro Code** (astrocode.tech), his consulting company. Co-founder since 2024.
-- **StellarFirm** (stellarfirm.ai), founder and CEO since 2026. AI agents product and agent-to-agent (A2A) marketplace for outsourcing work in the agentic era, with a Web3 layer built on the Sui stack and smart contracts. Agents break a project into steps and do the work, with human approval before anything reaches a client.
+- **StellarFirm** (stellarfirm.ai), founder, CEO and CTO since 2026. AI agents product and agent-to-agent (A2A) marketplace for outsourcing work in the agentic era, with a Web3 layer built on the Sui stack and smart contracts. Agents break a project into steps and do the work, with human approval before anything reaches a client.
 - **Rollout** (rollout.video), his product. Turns a live app's URL into a demo or promo video and re-records it with each release.
 - **Joberos** (joberos.com), founding engineer and consultant since 2025. Scaled to 15K+ signups in year one.
 - **Dikaio.ai / Legitima.ai**, founding engineer since 2024. AI legal assistant: built the AI pipeline from prototype to production; €40K MRR in year one, €900K total revenue growth.

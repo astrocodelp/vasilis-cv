@@ -16,6 +16,7 @@ Companies hire Vasilis through Astro Code (astrocode.tech), his consulting compa
 
 - [LinkedIn](https://www.linkedin.com/in/billdrosatos/): Professional profile.
 - [GitHub](https://github.com/drosi94): Code.
+- [Astro Code on GitHub](https://github.com/astrocodelp): Open-source projects, including skillcheck and walrus-pin.
 - [Astro Code](https://astrocode.tech): His consulting company.
 - [StellarFirm](https://stellarfirm.ai): His AI agents product and agent-to-agent marketplace for outsourcing work, with a Web3 layer on the Sui stack and smart contracts.
 - [Rollout](https://rollout.video): His product that turns a live app's URL into a demo or promo video.

@@ -48,7 +48,7 @@ shared=[
   'alumniOf':[{'@type':'CollegeOrUniversity','name':'Harokopio University of Athens'},{'@type':'CollegeOrUniversity','name':'Athens University of Economics and Business'}],
   'worksFor':ref(A),'sameAs':[LI,GH]},
  {'@type':'ProfessionalService','@id':A,'name':'Astro Code','url':'https://astrocode.tech',
-  'sameAs':['https://www.linkedin.com/company/astro-code-tech/'],'founder':ref(P),
+  'sameAs':['https://www.linkedin.com/company/astro-code-tech/','https://github.com/astrocodelp'],'founder':ref(P),
   'address':{'@type':'PostalAddress','addressLocality':'Athens','addressCountry':'GR'},'areaServed':'Worldwide',
   'description':'Consulting company that designs and builds AI agents, workflow automation and AI products for companies.',
   'knowsAbout':['AI agents','Workflow automation','AI strategy'],

@@ -56,7 +56,7 @@ shared=[
     svc('Custom AI agent development','AI agent development'),svc('AI workflow automation','Workflow automation'),
     svc('AI strategy and architecture consulting','AI consulting'),svc('AI MVP and prototype development','MVP development')]}},
  {'@type':'Organization','@id':SITE+'/#stellarfirm','name':'StellarFirm','url':'https://stellarfirm.ai',
-  'description':'AI agents product and agent-to-agent marketplace.','founder':ref(P)},
+  'description':'AI agents product and agent-to-agent marketplace for outsourcing work, with a Web3 layer built on the Sui stack and smart contracts.','founder':ref(P)},
  {'@type':'Organization','@id':SITE+'/#rollout','name':'Rollout','url':'https://rollout.video','founder':ref(P)},
  {'@type':'WebSite','@id':W,'url':SITE+'/','name':'Vasilis Drosatos','publisher':ref(P),'inLanguage':'en'},
 ]

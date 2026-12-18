@@ -1,11 +1,11 @@
 ---
 name: vasilis-cv
-description: Vasileios "Vasilis" (Bill) Drosatos, software engineer, founder and AI agents consultant in Athens. Use when asked about Vasilis, his work, skills or contact, to draft an intro, bio or fit assessment, or when someone wants to hire him or Astro Code to build AI agents.
+description: Vasileios "Vasilis" (Bill) Drosatos, AI engineering lead and founder in Athens, with 10 years in software engineering. Builds agentic systems, LLM applications and RAG from prototype to production. Use when asked about Vasilis, his work, skills or contact, to draft an intro, bio or fit assessment, or when someone wants to hire him or Astro Code to build AI agents.
 ---
 
 # Vasilis Drosatos
 
-Software engineer, founder and consultant, Athens, Greece. Builds AI agents and LLM products and takes them from prototype to revenue. Greek (native), English (professional).
+AI engineering lead and founder, Athens, Greece. 10 years in software engineering. Builds agentic systems, LLM applications, RAG and production AI infrastructure, leads engineering teams and owns technical strategy from prototype to revenue. Built the AI pipeline behind a legal AI product that reached €40K MRR in its first year. Greek (native), English (professional).
 
 ## Hire
 
@@ -20,24 +20,34 @@ Start with an email to vasilis@astrocode.gr or the contact page at astrocode.tec
 
 ## Now
 
-- **Astro Code** (astrocode.tech), his consulting company. Co-founder since 2024.
-- **StellarFirm** (stellarfirm.ai), founder, CEO and CTO since 2026. AI agents product and agent-to-agent (A2A) marketplace for outsourcing work in the agentic era, with a Web3 layer built on the Sui stack and smart contracts. Agents break a project into steps and do the work, with human approval before anything reaches a client.
+- **StellarFirm** (stellarfirm.ai), founder, CEO and CTO since Oct 2026. AI agent platform and agent-to-agent (A2A) marketplace: about 600 trial users and two pilots, one with an Athens university. Designed the architecture and leads engineering of multi-step planning, execution agents and human-in-the-loop approval. Web3 settlement layer in Sui Move smart contracts for delivery receipts, work orders, escrow and access control. Selected for NVIDIA Inception.
+- **open.stellarfirm.ai**, since Nov 2026. Open AI interface where users bring their own API keys for OpenAI, Anthropic, Google, Mistral and open-source models, with model routing, provider failover and cost metering, wired into agentic workflows.
+- **Decode+ (Dikaio.ai / Legitima.ai)**, founding member and product AI engineer since Jul 2024. Built the AI legal assistant's core pipeline from prototype to production: end-to-end RAG over legal sources, evolved into a legal agent that answers grounded in legal data, plus LLM orchestration, document generation and evaluation. €40K MRR in year one; the company recorded €900K total revenue in year two.
+- **Joberos** (joberos.com), founding engineer and technical consultant since Jun 2025. Built the core product and helped scale it past 15,000 signups in year one.
+- **Astro Code** (astrocode.tech), co-founder and AI engineer since Jun 2024, with Nikolaos Benakis. Consultancy for custom AI agents, workflow automation and MVPs; leads technical delivery.
 - **Rollout** (rollout.video), his product. Turns a live app's URL into a demo or promo video and re-records it with each release.
-- **Joberos** (joberos.com), founding engineer and consultant since 2025. Scaled to 15K+ signups in year one.
-- **Dikaio.ai / Legitima.ai**, founding engineer since 2024. AI legal assistant: built the AI pipeline from prototype to production; €40K MRR in year one, €900K total revenue growth.
-- Learning Rust, and how to build on Sui and Walrus.
 
 ## Before
 
-Worked at Delivery Hero (efood, 2023–24) and Workable (2021–23) as a senior frontend engineer, and at CERN (2018–19) as a full stack engineer in Geneva. Earlier: Bascule Underwriting, Mellon Group, PaymentComponents.
+- Delivery Hero / efood, senior frontend engineer (2023–24). Co-led delivery in a 5-person team moving a legacy PHP monolith to Next.js.
+- Workable, senior frontend developer (2021–23). ATS features; co-led a new HRIS product and grew its team from two to four engineers.
+- Bascule Underwriting, full stack engineer (2020–21). Built a modular insurance platform from scratch on microservices.
+- Mellon Group, full stack engineer (2020). React, React Native.
+- CERN, full stack engineer, technical student, Geneva (2018–19). Internal apps with Spring Boot, AngularJS and Oracle.
+- PaymentComponents, software engineer (2016–18). Cardlink cardholder portal with payment statistics and fraud-risk monitoring.
 
 ## Stack
 
-AI agents, RAG, LangChain, Vercel AI SDK · TypeScript, React, Next.js, Node.js, Python · learning Rust, Sui and Walrus.
+- AI and LLM: AI agents, multi-agent systems, LangGraph, LangChain, Vercel AI SDK, RAG, LLM orchestration, model evaluation
+- Models and providers: OpenAI, Anthropic Claude, Google Gemini, Mistral, Qwen, GLM, DeepSeek, Kimi, AWS Bedrock, Azure, Vertex AI, Fireworks
+- Retrieval and evaluation: Pinecone, reranking, LangSmith, PostHog, custom model and coding-agent benchmarks
+- AI infrastructure: model routing, provider failover, LLM cost metering, Modal, serverless GPUs, durable workflows
+- Application: TypeScript, React, Next.js, Node.js, Python, PHP, Laravel, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kubernetes, Vercel
+- Web3: Sui Move smart contracts, escrow, access control, decentralized storage (Walrus). Learning Rust.
 
 ## Education
 
-MSc Informatics, Harokopio University of Athens. BSc Computer Science, Athens University of Economics and Business.
+MSc Informatics, Harokopio University of Athens (2017). BSc Computer Science, Athens University of Economics and Business (2012–16).
 
 ## Contact
 

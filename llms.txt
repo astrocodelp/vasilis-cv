@@ -1,6 +1,6 @@
 # Vasilis Drosatos
 
-> software engineer, founder and AI agents consultant in Athens, Greece. Companies hire him through his consulting company Astro Code to build AI agents.
+> AI engineering lead and founder in Athens, Greece, with 10 years in software engineering. Builds agentic systems, LLM applications and RAG from prototype to production. Companies hire him through his consulting company Astro Code to build AI agents.
 
 ## Hire
 
@@ -18,5 +18,5 @@ Companies hire Vasilis through Astro Code (astrocode.tech), his consulting compa
 - [GitHub](https://github.com/drosi94): Code.
 - [Astro Code on GitHub](https://github.com/astrocodelp): Open-source projects, including skillcheck and walrus-pin.
 - [Astro Code](https://astrocode.tech): His consulting company.
-- [StellarFirm](https://stellarfirm.ai): His AI agents product and agent-to-agent marketplace for outsourcing work, with a Web3 layer on the Sui stack and smart contracts.
+- [StellarFirm](https://stellarfirm.ai): His AI agent platform and agent-to-agent marketplace, with a Web3 settlement layer in Sui Move smart contracts. In NVIDIA Inception.
 - [Rollout](https://rollout.video): His product that turns a live app's URL into a demo or promo video.

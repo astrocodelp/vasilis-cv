@@ -39,12 +39,12 @@ def svc(name,stype):
     return {'@type':'Offer','itemOffered':{'@type':'Service','name':name,'serviceType':stype,'provider':ref(A)}}
 shared=[
  {'@type':'Person','@id':P,'name':'Vasileios Drosatos','alternateName':['Vasilis Drosatos','Bill Drosatos'],
-  'givenName':'Vasileios','familyName':'Drosatos','jobTitle':'Software Engineer and AI Agents Consultant',
-  'description':'Software engineer and founder in Athens who builds AI agents and LLM products, and consults through his company Astro Code.',
+  'givenName':'Vasileios','familyName':'Drosatos','jobTitle':'AI Engineering Lead and Founder',
+  'description':'AI engineering lead and founder in Athens with 10 years in software engineering. Builds agentic systems, LLM applications and RAG, and consults through his company Astro Code.',
   'image':SITE+'/me.jpg','url':SITE+'/portfolio','email':'mailto:'+EMAIL,
   'address':{'@type':'PostalAddress','addressLocality':'Athens','addressCountry':'GR'},
   'nationality':{'@type':'Country','name':'Greece'},'knowsLanguage':['el','en'],
-  'knowsAbout':['AI agents','Agentic workflows','Large language models','Retrieval-augmented generation','LangChain','Vercel AI SDK','TypeScript','React','Next.js','Node.js','Python','Rust','Sui','Walrus'],
+  'knowsAbout':['AI agents','Agentic workflows','Multi-agent systems','Large language models','Retrieval-augmented generation','Model evaluation','Human-in-the-loop systems','LangGraph','LangChain','Vercel AI SDK','TypeScript','React','Next.js','Node.js','Python','Rust','Sui','Sui Move','Walrus'],
   'alumniOf':[{'@type':'CollegeOrUniversity','name':'Harokopio University of Athens'},{'@type':'CollegeOrUniversity','name':'Athens University of Economics and Business'}],
   'worksFor':ref(A),'sameAs':[LI,GH]},
  {'@type':'ProfessionalService','@id':A,'name':'Astro Code','url':'https://astrocode.tech',
@@ -56,11 +56,11 @@ shared=[
     svc('Custom AI agent development','AI agent development'),svc('AI workflow automation','Workflow automation'),
     svc('AI strategy and architecture consulting','AI consulting'),svc('AI MVP and prototype development','MVP development')]}},
  {'@type':'Organization','@id':SITE+'/#stellarfirm','name':'StellarFirm','url':'https://stellarfirm.ai',
-  'description':'AI agents product and agent-to-agent marketplace for outsourcing work, with a Web3 layer built on the Sui stack and smart contracts.','founder':ref(P)},
+  'description':'AI agent platform and agent-to-agent marketplace for outsourcing work, with a Web3 settlement layer in Sui Move smart contracts. Member of NVIDIA Inception.','founder':ref(P)},
  {'@type':'Organization','@id':SITE+'/#rollout','name':'Rollout','url':'https://rollout.video','founder':ref(P)},
  {'@type':'WebSite','@id':W,'url':SITE+'/','name':'Vasilis Drosatos','publisher':ref(P),'inLanguage':'en'},
 ]
-def profile(url): return {'@type':'ProfilePage','@id':url+'#profilepage','url':url,'mainEntity':ref(P),'about':ref(P),'isPartOf':ref(W),'dateModified':'2026-11-26'}
+def profile(url): return {'@type':'ProfilePage','@id':url+'#profilepage','url':url,'mainEntity':ref(P),'about':ref(P),'isPartOf':ref(W),'dateModified':'2026-12-18'}
 def ld(extra): return '<script type="application/ld+json" id="ld">\n'+json.dumps({'@context':'https://schema.org','@graph':extra+shared},ensure_ascii=False,separators=(',',':'))+'\n</script>'
 LDRE=r'<script type="application/ld\+json" id="ld">.*?</script>'
 
